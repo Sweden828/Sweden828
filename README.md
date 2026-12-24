@@ -1,16 +1,32 @@
-## Hi there 👋
+# Howdy, I'm Sweden828
 
-<!--
-**Sweden828/Sweden828** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Researcher · Currently building side projects
 
-Here are some ideas to get you started:
+I'm a researcher. There is always a bug. Writing from Atlanta, United States.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Curious about
+
+- CLI design
+- CSS
+
+## Daily drivers
+
+- `Python & SQL`
+- `Haskell`
+- `Rust`
+- `TypeScript, React & Node.js`
+- `TypeScript & Next.js`
+- `HTML & CSS`
+- `C#`
+
+## About me
+
+- 🔭 Currently building a parser for an obscure format
+- 🎯 Interested in CLI design and CSS
+
+## Currently
+
+- 🔨 Building a Rust rewrite of something
+- 🧪 Exploring databases
+
+_Happy coding!_
